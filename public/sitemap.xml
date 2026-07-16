@@ -3,7 +3,7 @@
   <url><loc>https://devanta.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://devanta.pages.dev/showcase</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://devanta.pages.dev/pricing</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc> https://devanta.pages.dev/docs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://devanta.pages.dev/docs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://devanta.pages.dev/blog</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://devanta.pages.dev/blog/generic-wordpress-themes</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://devanta.pages.dev/blog/core-web-vitals-ecommerce</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -11,8 +11,8 @@
   <url><loc>https://devanta.pages.dev/blog/problem-with-unlimited-revisions</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://devanta.pages.dev/blog/choosing-a-tech-stack-that-lasts</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://devanta.pages.dev/blog/briefing-call-questions-that-matter</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc> https://devanta.pages.dev/about</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc> https://devanta.pages.dev/contact</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://devanta.pages.dev/about</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://devanta.pages.dev/contact</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://devanta.pages.dev/privacy-policy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://devanta.pages.dev/terms-of-service</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
