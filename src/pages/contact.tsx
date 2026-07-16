@@ -99,7 +99,7 @@ export default function Contact() {
 
   <div className="flex gap-3 mt-6 flex-wrap">
     <a
-      href="https://linkedin.com/company/devanta"
+      href="https://linkedin.com/"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="LinkedIn"
@@ -109,7 +109,7 @@ export default function Contact() {
     </a>
 
     <a
-      href="https://github.com/devanta"
+      href="https://github.com/TanzeelNaqash/Devanta"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="GitHub"
@@ -119,7 +119,7 @@ export default function Contact() {
     </a>
 
     <a
-      href="https://instagram.com/devanta"
+      href="https://instagram.com/tanzeel_naqash"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Instagram"
@@ -129,7 +129,7 @@ export default function Contact() {
     </a>
 
     <a
-      href="https://x.com/devanta"
+      href="https://x.com/"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="X"
