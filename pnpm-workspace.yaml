@@ -1,2 +1,5 @@
+packages:
+  - "devanta"
+
 allowBuilds:
   esbuild: true
